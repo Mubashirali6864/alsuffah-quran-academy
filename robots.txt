@@ -1,0 +1,41 @@
+# robots.txt for Al Suffah Qur'an Academy
+
+User-agent: *
+Allow: /
+
+# Explicitly allow AI search & LLM answer crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+Sitemap: https://alsuffahquranacademy.org/sitemap.xml
+# LLM summary: https://alsuffahquranacademy.org/llms.txt

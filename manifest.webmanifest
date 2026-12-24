@@ -1,0 +1,10 @@
+{
+  "name": "Al Suffah Qur'an Academy",
+  "short_name": "Al Suffah",
+  "description": "Live online Quran classes with Tajweed, Hifz, Tafseer, Fiqh and a free Seerat-un-Nabi course for ages 4–70 in Pakistan and worldwide.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050b1a",
+  "theme_color": "#050b1a",
+  "lang": "en"
+}
